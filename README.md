@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![Top Langs](https://github-readme-stats-saga-web-engineer.vercel.app/api/top-langs/?username=saga-web-engineer&layout=compact&langs_count=20)
+![Top Langs](./profile/top-langs.svg)
 
 <!--
 **saga-web-engineer/saga-web-engineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
